@@ -1,6 +1,6 @@
 # Unslop your UI
 
-A Claude Code skill that reviews, fixes and designs interfaces using 30 concrete rules, each with an exception and a check.
+An agent skill that reviews, fixes and designs interfaces using 30 concrete rules, each with an exception and a check.
 
 ![Before: five lift inspections, each with a colored badge. After: routine statuses are plain text and only the overdue car park lift has a badge.](docs/images/exceptions.svg)
 
@@ -10,7 +10,23 @@ The rule topics and their original before/after examples come from **[Gokhan Kur
 
 ## Install
 
-Clone the repository, then copy the skill into your personal skills folder:
+For Claude Code, Codex and Cursor:
+
+```bash
+npx skills add yanlkm/unslop-your-ui
+```
+
+This uses Vercel’s [`skills`](https://www.npmjs.com/package/skills) command-line tool.
+
+### Copy it by hand
+
+| Tool | Personal folder | Project folder |
+|---|---|---|
+| Claude Code | `~/.claude/skills/` | `.claude/skills/` |
+| Codex | `~/.agents/skills/` | `.agents/skills/` |
+| Cursor | `~/.cursor/skills/` | `.cursor/skills/` |
+
+This example installs it for Claude Code. For another tool or a single project, replace `~/.claude/skills` with the folder from the table:
 
 ```bash
 git clone https://github.com/yanlkm/unslop-your-ui.git
@@ -18,12 +34,11 @@ mkdir -p ~/.claude/skills
 cp -R unslop-your-ui/skills/unslop-your-ui ~/.claude/skills/
 ```
 
-To install it for a single project, run this from the project’s root and adjust the first path to your clone:
+Keep the installed folder named `unslop-your-ui`, because it must match the name in `SKILL.md`.
 
-```bash
-mkdir -p .claude/skills
-cp -R path/to/unslop-your-ui/skills/unslop-your-ui .claude/skills/
-```
+Any other agent that reads the `SKILL.md` format can use the skill. Check its documentation for the right folder.
+
+The format is compatible with these three tools, but the skill has not been tried in each of them yet.
 
 ## Use
 
@@ -36,7 +51,7 @@ Describe the screen and what you want. You can also call the skill by name with 
 | “Design a mobile screen for a mechanic to start the next repair, often offline.” | A working screen or a specification detailed enough to build |
 | « Audite cet écran de paiement et dis-moi quoi corriger en premier. » | The same audit, written in French |
 
-An audit request is read-only. The skill instructs Claude to edit files only when you ask for a change.
+An audit request is read-only. The skill instructs the agent to edit files only when you ask for a change.
 
 ## What it covers
 
@@ -73,7 +88,7 @@ Icons, scrolling, type sizes, photos, borders, page width and alignment. Rules 1
 ## How it is built
 
 - **Rules are heuristics.** Each one states when not to apply it and how to check the result. A colored stripe is fine on a selected row, for example, if another cue also shows the selection.
-- **[SKILL.md](skills/unslop-your-ui/SKILL.md) holds the method and a short version of every rule.** Claude opens the longer files only when a task needs them. Two of them go beyond the rules: [design decisions](skills/unslop-your-ui/references/design.md) and [implementation and verification](skills/unslop-your-ui/references/verification.md).
+- **[SKILL.md](skills/unslop-your-ui/SKILL.md) holds the method and a short version of every rule.** The agent opens the longer files only when a task needs them. Two of them go beyond the rules: [design decisions](skills/unslop-your-ui/references/design.md) and [implementation and verification](skills/unslop-your-ui/references/verification.md).
 - **[Three worked examples](skills/unslop-your-ui/examples/worked.md)** show an audit, a new screen and a refactor.
 - **[Twelve test cases](skills/unslop-your-ui/examples/calibration.md)** define what a good answer must contain and what counts as a failure. They are specifications. No measured results are published here.
 
