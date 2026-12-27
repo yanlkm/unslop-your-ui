@@ -104,7 +104,7 @@ For a new rule, follow [Extending the skill](skills/unslop-your-ui/references/so
 
 - [Part 1](https://x.com/gkurttech/status/2136014514784989589), rules 01 to 10
 - [Part 2](https://x.com/gkurttech/status/2136422260567314558), rules 11 to 20
-- Part 3, rules 21 to 30. The direct link is not known yet, so see [the author’s X profile](https://x.com/gkurttech).
+- [Part 3](https://x.com/gkurttech/status/2137095387035128179), rules 21 to 30
 
 **[yanlkm](https://github.com/yanlkm)** turned them into a skill and wrote the method, exceptions, checks and test cases.
 
