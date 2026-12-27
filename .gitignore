@@ -1,0 +1,17 @@
+# System and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local archives and secrets
+*.zip
+*.skill
+.env*
+
+# Media from the source videos must not be committed
+assets/
+*.jpg
+*.jpeg
+*.mp4
+*.mov
