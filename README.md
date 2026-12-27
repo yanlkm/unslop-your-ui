@@ -90,7 +90,7 @@ Icons, scrolling, type sizes, photos, borders, page width and alignment. Rules 1
 - **Rules are heuristics.** Each one states when not to apply it and how to check the result. A colored stripe is fine on a selected row, for example, if another cue also shows the selection.
 - **[SKILL.md](skills/unslop-your-ui/SKILL.md) holds the method and a short version of every rule.** The agent opens the longer files only when a task needs them. Two of them go beyond the rules: [design decisions](skills/unslop-your-ui/references/design.md) and [implementation and verification](skills/unslop-your-ui/references/verification.md).
 - **[Three worked examples](skills/unslop-your-ui/examples/worked.md)** show an audit, a new screen and a refactor.
-- **[Twelve test cases](skills/unslop-your-ui/examples/calibration.md)** define what a good answer must contain and what counts as a failure. They are specifications. No measured results are published here.
+- **[Thirteen test cases](skills/unslop-your-ui/examples/calibration.md)** define what a good answer must contain and what counts as a failure. They are specifications. No measured results are published here.
 
 ## Contribute
 

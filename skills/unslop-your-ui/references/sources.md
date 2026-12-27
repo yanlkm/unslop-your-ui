@@ -1,6 +1,6 @@
 # Sources, credits and maintenance
 
-Version 1.0.0 · Unslop your UI
+Version 1.1.0 · Unslop your UI
 
 ## Credits
 
